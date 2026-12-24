@@ -1532,9 +1532,18 @@ MOBILE RESPONSIVENESS ↓
         max-width: 512px;
     }
 
+
+
+    h1 {
+        font-size: 36px;
+        color: #1a202c;
+        line-height: 1.25;
+    }
+
+
     .header__img--wrapper {
         display: flex;
-        justify-content: flex;
+        justify-content: flex-end;
     }
 
     #features .section__title, #pricing .section__title {
@@ -1564,6 +1573,10 @@ MOBILE RESPONSIVENESS ↓
 
 @media (max-width: 1024px) {
 
+    .nav__links {
+        display: none;
+    }
+
     .btn__menu {
         display: block;
     }
@@ -1571,6 +1584,33 @@ MOBILE RESPONSIVENESS ↓
         flex-direction: column;
         align-items: center;
     }
+
+    .header__description {
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .header__description, .header__img--wrapper {
+        width: 100%;
+        max-width: 512px;
+        margin: 0 auto;
+    }
+
+    .header__customers--title, .header__img--wrapper {
+        margin-top: 48px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    .header__customers {
+        padding-right: 0px;
+    }
+
+
     footer {
         padding: 80px 32px;
     }
@@ -1677,6 +1717,16 @@ MOBILE RESPONSIVENESS ↓
     #values .row {
         flex-direction: column-reverse;
     }
+
+    .features {
+        justify-content: center;
+    }
+
+    .feature {
+        width: auto;
+        max-width: 384px;
+    }
+
     #steps .row,
     #testimonials .row {
         flex-direction: column;
@@ -1779,6 +1829,31 @@ MOBILE RESPONSIVENESS ↓
     }
     main {
         margin-bottom: 80px;
+    }
+
+    .header__email {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .header__email--input {
+        position: static;
+        padding: 16px 0;
+        padding-left: 32px;
+        line-height: 1.5;
+    }
+
+    .header__email--btn {
+        width: 100%;
+        padding: 16px 0;
+        margin: 16px 0;
+        margin-bottom: 0px;
+        line-height: 1.5;
+    }
+
+    .header__customers--title {
+        font-size: 14px;
+        letter-spacing: 0.05em;
     }
 
     .feature__row {
