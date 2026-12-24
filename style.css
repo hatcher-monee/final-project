@@ -1005,8 +1005,12 @@ PRICING ↓
     padding: 2rem;
 }
 
+.plan__middle {
+    text-transform: none;
+}
+
 .plan:nth-child(odd) .plan__name, .plan:nth-child(odd) .plan__price, .plan:nth-child(odd) .plan__target
-Specificity: (0,3,0)
+
  {
     color: #1a202c;
 }
@@ -1053,6 +1057,15 @@ Specificity: (0,3,0)
     font-size: 0.875rem;
     text-transform: uppercase;
     letter-spacing: 0.05em;
+}
+
+.plan:nth-child(2), .plan:nth-child(2) .plan__feature {
+    color: #fff;
+}
+
+.plan:nth-child(2) .plan__button {
+    background: #fff;
+    color: rgb(76, 81, 191);
 }
 
 /* 
@@ -1334,6 +1347,13 @@ footer {
     margin-bottom: -32px;
     position: relative;
     overflow: hidden;
+}
+
+.footer__logo, .footer__socials {
+    flex: 1;
+}
+.footer__socials {
+    justify-content: flex-end;
 }
 
 .footer__blob--1 {
