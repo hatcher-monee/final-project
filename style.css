@@ -1861,6 +1861,13 @@ MOBILE RESPONSIVENESS ↓
         align-items: center;
         text-align: center;
     }
+    
+    .feature {
+       width: 100%;
+       margin: 0 auto;
+       text-align: center;
+       align-items: center;
+    }
 
     .section__title {
         font-size: 30px;
